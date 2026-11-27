@@ -61,6 +61,7 @@ Student-record/
 ├── admin.h
 ├── file.txt
 ├── main.c
+├── main.exe
 ├── methods.c
 ├── methods.h
 ├── user.c
@@ -91,13 +92,13 @@ The project uses text files to store student information instead of a database.
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/nooody2005/my-project.git
+git clone https://github.com/nooody2005/My-Student-Record-System.git
 ```
 
 2. Navigate to the project directory:
 
 ```bash
-cd my-project
+cd My-Student-Record-System
 ```
 
 3. Compile the source files:
