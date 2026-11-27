@@ -8,6 +8,7 @@ A **Student Record Management System** developed using **C Programming**. This c
 ## ✨ Features
 
 ### 👨‍💼 Admin Mode
+
 - 🔐 Admin password authentication.
 - ➕ Add new student records.
 - 🗑️ Remove student records using Student ID.
@@ -16,6 +17,7 @@ A **Student Record Management System** developed using **C Programming**. This c
 - 🔑 Change admin password.
 
 ### 👤 User Mode
+
 - 🔍 View personal student records.
 - 🔑 Update personal password.
 - ✏️ Edit personal name.
@@ -49,19 +51,39 @@ Each student record contains:
 
 ---
 
+## 📁 Project Structure
+
+```text
+Student-record/
+│
+├── .vscode/
+├── admin.c
+├── admin.h
+├── file.txt
+├── main.c
+├── methods.c
+├── methods.h
+├── user.c
+├── user.h
+└── README.md
+```
+
+---
+
 ## 📁 File Handling
 
 The project uses text files to store student information instead of a database.
 
 - 📄 `file.txt`: Stores the admin password and student records.
-- 📝 `temp.txt`: Used as a temporary file when modifying or deleting records.
+- 📝 `temp.txt`: Used as a temporary file when updating or deleting records.
 
 ---
 
 ## 🚀 Getting Started
 
 ### Prerequisites
-- A C compiler (such as GCC).
+
+- GCC Compiler.
 - Windows operating system.
 
 ### Installation
@@ -75,12 +97,20 @@ git clone https://github.com/nooody2005/my-project.git
 2. Navigate to the project directory:
 
 ```bash
-cd Student-record
+cd my-project
 ```
 
-3. Compile the source files according to the project structure.
+3. Compile the source files:
 
-4. Run the generated executable.
+```bash
+gcc main.c admin.c methods.c user.c -o main.exe
+```
+
+4. Run the application:
+
+```bash
+main.exe
+```
 
 > **Note:** Make sure `file.txt` exists in the application's working directory and contains the required initial admin password.
 
